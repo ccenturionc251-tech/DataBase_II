@@ -8,4 +8,7 @@ Este repositorio contiene manejo de creacion de base de datos en SQL Server 2025
 # Autor
 © Jaime Llanos
 
+# Estudiante
+Centurion Coronado Cristhian Paul
+
 Date: 16.11.2026

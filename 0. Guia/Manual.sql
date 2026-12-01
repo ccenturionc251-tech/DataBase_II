@@ -75,4 +75,3 @@ SELECT nombre,apellidos from Empleados; --te va a botar nombres, apellidos regis
 --El where nos ayuda a filtrar filas por datos especificos, por ejemplo si yo busco al empleado Juan debo colocar lo siguiente:
 select * from Empleados where nombre='Juan';
 --Este comando ayuda a filtrar toda la fil, ya no solo el dato
---3.5. 

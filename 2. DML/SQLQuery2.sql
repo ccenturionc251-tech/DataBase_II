@@ -1,4 +1,4 @@
--- Formas de INSERTAR Datos
+-- Formas de INSERTAR Datos en SQL
 use Turismo_CPCC;
 go
 --1ra Forma Larga

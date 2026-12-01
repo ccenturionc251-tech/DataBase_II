@@ -3,6 +3,7 @@ Base Datos para sector Turismo
 ------------------------------
 Incluye Reservas, Clientes, Empleados, Transporte, Hospedaje
 Lugares Turisticos, Proveedores ect.
+Realizado en clases
 */
 
 --USA BASE MODELO
